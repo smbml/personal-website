@@ -312,7 +312,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Bateman]
-  first_name: [Samuel M]
+  first_name: [Samuel M, Samuel M.]
 
   style: apa
   locale: en
@@ -364,6 +364,9 @@ filtered_bibtex_keywords:
     poster,
     preview,
     preview_video,
+    preview_alt,
+    resume,
+    ids,
     selected,
     slides,
     supp,

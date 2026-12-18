@@ -78,9 +78,17 @@ You can easily create your own collections, apps, short stories, courses, or wha
 
 ## Adding a new publication
 
-To add publications create a new entry in the [\_bibliography/papers.bib](_bibliography/papers.bib) file. You can find the BibTeX entry of a publication in Google Scholar by clicking on the quotation marks below the publication title, then clicking on "BibTeX", or also in the conference page itself. By default, the publications will be sorted by year and the most recent will be displayed first. You can change this behavior and more in the `Jekyll Scholar` section in [\_config.yml](_config.yml) file.
+[Papers](_bibliography/papers.bib) supplies the website, CV and résumé. Add each public paper once, newest first. The publications page lists every paper. Use `selected={true}` to feature a paper on the homepage and `resume={true}` to include it on the résumé. The two flags are independent.
 
-You can add extra information to a publication, like a PDF file in the `assets/pdfs/` directory and add the path to the PDF file in the BibTeX entry with the `pdf` field. Some of the supported fields are: `abstract`, `altmetric`, `annotation`, `arxiv`, `bibtex_show`, `blog`, `code`, `dimensions`, `doi`, `eprint`, `html`, `isbn`, `pdf`, `pmid`, `poster`, `slides`, `supp`, `video`, and `website`.
+Use `Bateman, Samuel M.` in the author list. For conferences, use `booktitle` for the full name and `series` for the acronym. Set `keywords={workshop}` on workshop papers and add `eventtitle` when the workshop has its own name. Use `journal` on articles. Include a DOI or URL for the printed title link. Set `pdf` to the paper URL and `website` to the project page.
+
+Store thumbnails in [publication_preview](assets/img/publication_preview/) and set `preview` to the filename. Describe the scene in `preview_alt`. Pick a single action that reads at 125 pixels wide. A landscape frame around 4∶3 fits the publication list well.
+
+- [EgoLAP, Figure 1](https://arxiv.org/pdf/2610.08726#page=1) shows hands wiping a pot from the first-person view.
+- [PlayWorld, autonomous play](https://robot-playworld.github.io/videos/1_play_data/blocks.mp4#t=4) shows a gripper standing a block on end.
+- [MixWorld, Figure 1](https://www.alphaxiv.org/abs/2611.mixworld-sim-real-robot-world-models.pdf#page=2) shows the robot choosing a path toward a plate.
+
+The navigation link serves [assets/pdf/cv.pdf](assets/pdf/cv.pdf). Refresh this file with `make website` in the sibling document checkout before publishing a new paper.
 
 ### Author annotation
 
