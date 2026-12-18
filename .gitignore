@@ -11,3 +11,7 @@ assets/libs/
 node_modules/
 vendor
 .idea
+
+# The website serves only the public CV.
+/assets/pdf/resume.pdf
+/assets/json/resume.json

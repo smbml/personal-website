@@ -731,19 +731,35 @@ footer.sticky-bottom {
           }
         }
 
-        > em {
+        em {
           border-bottom: 1px solid;
           font-style: normal;
         }
 
-        > span.more-authors {
+        .more-authors {
+          background: none;
+          border: 0;
+          padding: 0;
+          font: inherit;
           color: var(--global-text-color-light);
-          border-bottom: 1px dashed var(--global-text-color-light);
           cursor: pointer;
 
           &:hover {
             color: var(--global-text-color);
-            border-bottom: 1px dashed var(--global-text-color);
+          }
+
+          span {
+            color: inherit;
+            border-bottom: 1px dashed;
+          }
+
+          &[aria-expanded="true"] {
+            margin-inline-start: 0.5rem;
+          }
+
+          &[aria-expanded="false"] .collapse-label,
+          &[aria-expanded="true"] .expand-label {
+            display: none;
           }
         }
       }
